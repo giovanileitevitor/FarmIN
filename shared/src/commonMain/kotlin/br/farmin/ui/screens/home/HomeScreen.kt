@@ -104,7 +104,7 @@ private fun HomeTopBar(modifier: Modifier = Modifier) {
         HeaderAction(Icons.Filled.Notifications, "Notificações")
         Surface(color = FarmGreen, shape = CircleShape, modifier = Modifier.size(30.dp)) {
             Icon(
-                Icons.Filled.AccountCircle,
+                imageVector = Icons.Filled.AccountCircle,
                 contentDescription = "Perfil",
                 tint = Color.White,
                 modifier = Modifier.padding(4.dp)

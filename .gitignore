@@ -1,19 +1,26 @@
-*.iml
-.kotlin
-.gradle
+# Gradle e builds
+.gradle/
 **/build/
-xcuserdata
-!src/**/build/
+.kotlin/
 local.properties
-.idea
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# macOS
 .DS_Store
-captures
-.externalNativeBuild
-.cxx
-*.xcodeproj/*
-!*.xcodeproj/project.pbxproj
-!*.xcodeproj/xcshareddata/
-!*.xcodeproj/project.xcworkspace/
-!*.xcworkspace/contents.xcworkspacedata
-**/xcshareddata/WorkspaceSettings.xcsettings
-node_modules/
+
+# Xcode
+DerivedData/
+**/xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+
+# Artefatos de distribuição
+*.apk
+*.aab
+*.ipa
